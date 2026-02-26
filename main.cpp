@@ -26,5 +26,7 @@ int main()
     /*atlag /= N_ELEMENTS;*/
     std::cout << "Atlag: " << atlag << std::endl;
     delete[] b;                                         //Plusz sor került be, ahol a memória felszabadul
+    
+    std::cout<<"Extra kiiratás a git házi feladathoz"<<std::endl;
     return 0;
 }
